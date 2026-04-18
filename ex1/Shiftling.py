@@ -13,7 +13,6 @@ class Shiftling(Creature, TransformCapability):
     def __init__(self) -> None:
         """Initialise Shiftling. TransformCapability sets is_transformed."""
         Creature.__init__(self, "Shiftling", "Normal")
-        # TransformCapability.__init__ sets self.is_transformed = False
         TransformCapability.__init__(self)
 
     def attack(self) -> str:

@@ -12,7 +12,6 @@ class TransformCapability(ABC):
 
     def __init__(self) -> None:
         """Initialise the transform state to False (not transformed)."""
-        # This attribute persists across method calls on the same instance
         self.is_transformed: bool = False
 
     @abstractmethod

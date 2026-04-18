@@ -14,9 +14,7 @@ class Sproutling(Creature, HealCapability):
 
     def __init__(self) -> None:
         """Initialise Sproutling. Both parent __init__ methods are called."""
-        # Creature.__init__ sets name and type
         Creature.__init__(self, "Sproutling", "Grass")
-        # HealCapability has no __init__ state, but calling ABC is harmless
         HealCapability.__init__(self)
 
     def attack(self) -> str:

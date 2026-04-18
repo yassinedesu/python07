@@ -31,5 +31,4 @@ class NormalStrategy(BattleStrategy):
         creature : Creature
             The creature performing the attack.
         """
-        # NormalStrategy is always valid, so no exception check needed
         print(creature.attack())

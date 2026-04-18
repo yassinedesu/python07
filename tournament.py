@@ -62,18 +62,18 @@ def battle(opponents: List[Opponent]) -> None:
 
 
 if __name__ == "__main__":
-    # Instantiate all factories
+    """Instantiate all factories"""
     flame_factory: FlameFactory = FlameFactory()
     aqua_factory: AquaFactory = AquaFactory()
     healing_factory: HealingCreatureFactory = HealingCreatureFactory()
     transform_factory: TransformCreatureFactory = TransformCreatureFactory()
 
-    # Instantiate all strategies
+    """Instantiate all strategies"""
     normal_strategy: NormalStrategy = NormalStrategy()
     aggressive_strategy: AggressiveStrategy = AggressiveStrategy()
     defensive_strategy: DefensiveStrategy = DefensiveStrategy()
 
-    # Tournament 0: basic — valid combinations
+    """Tournament 0: basic — valid combinations"""
     print("Tournament 0 (basic)")
     print(" [ (Flameling+Normal), (Healing+Defensive) ]")
     battle([
@@ -83,7 +83,7 @@ if __name__ == "__main__":
 
     print()
 
-    # Tournament 1: error — Flameling cannot use AggressiveStrategy
+    """Tournament 1: error — Flameling cannot use AggressiveStrategy"""
     print("Tournament 1 (error)")
     print(" [ (Flameling+Aggressive), (Healing+Defensive) ]")
     battle([
@@ -93,7 +93,7 @@ if __name__ == "__main__":
 
     print()
 
-    # Tournament 2: multiple opponents — all valid combinations
+    """Tournament 2: multiple opponents — all valid combinations"""
     print("Tournament 2 (multiple)")
     print(" [ (Aquabub+Normal), (Healing+Defensive), (Transform+Aggressive) ]")
     battle([

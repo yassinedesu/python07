@@ -66,7 +66,6 @@ def test_transform_factory(factory: CreatureFactory) -> None:
         print(creature.attack())
 
         if isinstance(creature, TransformCapability):
-            # Transform, boosted attack, then revert
             print(creature.transform())
             print(creature.attack())
             print(creature.revert())

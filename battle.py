@@ -20,11 +20,9 @@ def test_factory(factory: CreatureFactory) -> None:
     """
     print("Testing factory")
 
-    # Create both forms through the factory interface only
     base: Creature = factory.create_base()
     evolved: Creature = factory.create_evolved()
 
-    # Each creature must be describable and able to attack
     print(base.describe())
     print(base.attack())
     print(evolved.describe())
@@ -49,13 +47,11 @@ def test_battle(
     creature_a: Creature = factory_a.create_base()
     creature_b: Creature = factory_b.create_base()
 
-    # Show both combatants
     print(creature_a.describe())
     print(" vs.")
     print(creature_b.describe())
     print(" fight!")
 
-    # Both attack
     print(creature_a.attack())
     print(creature_b.attack())
 
